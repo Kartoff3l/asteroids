@@ -45,6 +45,7 @@ class Player(CircleShape):
         self.position += rotated_with_speed_vector
 
     def shoot(self) -> None:
+        # set shoot cooldowns
         if self.shoot_timer > 0:
                 return None
         self.shoot_timer = PLAYER_SHOOT_COOLDOWN_SECONDS
